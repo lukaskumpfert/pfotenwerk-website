@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Termin anfragen | Kleintierpraxis Pfotenwerk</title>
+<meta name="description" content="Fragen Sie online einen Termin für Ihren Hund oder Ihre Katze an.">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf"><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="11" cy="21" rx="5" ry="6.5"/><ellipse cx="19" cy="11" rx="5" ry="6.5"/><ellipse cx="30" cy="11" rx="5" ry="6.5"/><ellipse cx="38" cy="21" rx="5" ry="6.5"/><path d="M24 22c8 0 14 9 13 15-1 5-6 5-13 3-7 2-12 2-13-3-1-6 5-15 13-15z"/></svg><span>Pfotenwerk<small>Kleintierpraxis für Hund und Katze</small></span></a>
+  <button class="menue" type="button" aria-expanded="false">Menü</button>
+  <nav aria-label="Hauptmenü"><ul>
+    <li><a href="index.html">Start</a></li>
+    <li><a href="leistungen.html">Leistungen</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+    <li><a class="knopf" href="termin.html">Termin anfragen</a></li>
+  </ul></nav>
+</div></header>
+<main id="inhalt">
+<div class="seitenkopf"><div class="wrap"><h1>Termin anfragen</h1><p class="lead">Nennen Sie uns Ihren Wunsch. Verbindlich ist der Termin erst, wenn wir ihn bestätigt haben. Bei akuten Beschwerden rufen Sie bitte an.</p></div></div>
+<section><div class="wrap" style="max-width:760px">
+  <form id="termin-form">
+    <fieldset class="voll wahl"><legend>Wer kommt zu uns?</legend>
+      <label><input type="radio" name="tierart" value="Hund" required> Hund</label>
+      <label><input type="radio" name="tierart" value="Katze"> Katze</label>
+    </fieldset>
+    <div><label for="tiername">Name des Tieres</label><input id="tiername" name="tiername" required></div>
+    <div><label for="anliegen">Anliegen</label><select id="anliegen" name="anliegen" required><option value="">Bitte wählen</option><option>Vorsorge oder Impfung</option><option>Krankheit oder Schmerzen</option><option>Zähne</option><option>Operation oder Nachkontrolle</option><option>Etwas anderes</option></select></div>
+    <div><label for="datum">Wunschtag</label><input id="datum" name="datum" type="date" required></div>
+    <div><label for="zeit">Wunschzeit</label><select id="zeit" name="zeit"><option>Egal</option><option>Vormittags</option><option>Nachmittags (Mo–Fr)</option></select></div>
+    <div><label for="name">Ihr Name</label><input id="name" name="name" autocomplete="name" required></div>
+    <div><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" required></div>
+    <div class="voll"><label for="email">E-Mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div class="voll"><label for="nachricht">Was sollten wir wissen? (freiwillig)</label><textarea id="nachricht" name="nachricht" rows="4"></textarea></div>
+    <label class="voll check"><input type="checkbox" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. Mehr im <a href="datenschutz.html">Datenschutz</a>.</span></label>
+    <div class="voll"><button class="knopf" type="submit">Anfrage senden</button></div>
+    <p class="meldung" role="status" hidden></p>
+  </form>
+  <noscript><p>Für das Formular ist JavaScript nötig. Bitte rufen Sie uns an.</p></noscript>
+</div></section>
+</main>
+<div class="notfall"><div class="wrap"><span><strong>Notfall?</strong> Bitte immer zuerst anrufen: <a href="tel:+493023125123">030 23125 123</a></span><span><a href="kontakt.html#notfall">Was außerhalb der Sprechzeiten gilt</a></span></div></div>
+<footer><div class="wrap">
+  <div><strong>Kleintierpraxis Pfotenwerk</strong><br>Musterweg 12<br>12345 Musterstadt</div>
+  <div>Telefon <a href="tel:+493023125123">030 23125 123</a><br><a href="mailto:praxis@pfotenwerk.example">praxis@pfotenwerk.example</a></div>
+  <div><a href="impressum.html">Impressum</a><br><a href="datenschutz.html">Datenschutz</a></div>
+  <p class="entwurf">Designentwurf: Namen, Texte, Zeiten und Kontaktdaten sind Beispiele.</p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
