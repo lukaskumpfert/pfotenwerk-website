@@ -21,9 +21,26 @@ if (form) {
     e.preventDefault();
     const meldung = form.querySelector('.meldung');
     const name = form.elements.tiername.value.trim();
-    meldung.textContent = `Danke! Die Anfrage für ${name} ist ausgefüllt. Hinweis zum Entwurf: Es wurde noch nichts verschickt oder gespeichert.`;
     meldung.hidden = false;
-    form.reset();
+    meldung.textContent = 'Wird gesendet …';
     meldung.scrollIntoView({ block: 'nearest' });
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: new FormData(form),
+    })
+      .then((res) => res.json())
+      .then((json) => {
+        if (json.success) {
+          meldung.textContent = `Danke! Die Anfrage für ${name} wurde gesendet. Wir melden uns bei Ihnen.`;
+          form.reset();
+        } else {
+          meldung.textContent = 'Es gab ein Problem beim Senden. Bitte rufen Sie uns an: 030 23125 123.';
+        }
+      })
+      .catch(() => {
+        meldung.textContent = 'Es gab ein Problem beim Senden. Bitte rufen Sie uns an: 030 23125 123.';
+      });
   });
 }
